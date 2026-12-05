@@ -19,6 +19,7 @@ Backend-разработчик и студент. Создаю веб-прило
 
 - Стек: Python, FastAPI, SQLAlchemy, PostgreSQL
 - [Исходный код](https://github.com/aidynk1/study-planner)
+- [Swagger на Render](https://study-planner-dvo4.onrender.com/docs)
 
 ### [TaskMaster API](https://github.com/aidynk1/TaskMaster-API)
 
